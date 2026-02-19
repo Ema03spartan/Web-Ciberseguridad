@@ -1,0 +1,326 @@
+/* ============================================
+   STYLE.CSS - Pagina de Ciberseguridad
+   ============================================ */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #034615 0%, #03e948 100%);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ============================================
+   TABLA PRINCIPAL (la que arma todo el layout)
+   ============================================ */
+.tabla-principal {
+    width: 100%;          /* ocupa todo el ancho de la pantalla */
+    border-collapse: collapse;
+    background: white;
+    table-layout: fixed;  /* las columnas respetan el ancho fijo */
+}
+
+/* Celda del main - columna izquierda, mas ancha */
+.celda-main {
+    width: 82%;
+    vertical-align: top;
+    padding: 0;
+}
+
+/* Celda del aside - columna derecha, mas estrecha */
+.celda-aside {
+    width: 18%;
+    vertical-align: top;
+    padding: 0;
+    background: #f0faf1;
+}
+
+/* ============================================
+   HEADER
+   ============================================ */
+header {
+    background: linear-gradient(90deg, #022d0e, #1a7a2e);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+.logo {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+h1 {
+    color: #03e948;
+    font-size: 2em;
+    margin: 10px 0 0 0;
+}
+
+/* ============================================
+   NAV
+   ============================================ */
+nav {
+    background: #022d0e;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: #f2f7f3;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+    font-size: 0.9em;
+    padding: 6px 10px;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #03e948;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* ============================================
+   MAIN
+   ============================================ */
+main {
+    padding: 20px 25px;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+h2 {
+    color: #034615;
+    font-size: 1.5em;
+    border-left: 5px solid #03e948;
+    padding-left: 10px;
+}
+
+h3 {
+    color: #1a7a2e;
+    font-size: 1.1em;
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+/* ============================================
+   ASIDE
+   ============================================ */
+aside {
+    padding: 18px;
+    position: sticky;
+    top: 0;
+}
+
+aside h3 {
+    color: #034615;
+    border-bottom: 2px solid #03e948;
+    padding-bottom: 4px;
+    font-size: 0.95em;
+    margin-top: 15px;
+}
+
+aside h3:first-child {
+    margin-top: 0;
+}
+
+aside p {
+    font-size: 0.88em;
+}
+
+aside iframe {
+    width: 80%;
+    height: 200px;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+    background: #022d0e;
+    color: #aaffbb;
+    text-align: center;
+    padding: 18px;
+    font-size: 0.9em;
+}
+
+footer p {
+    margin: 4px 0;
+}
+
+/* ============================================
+   TABLAS DE CONTENIDO (dentro del main)
+   ============================================ */
+.tabla-seccion {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 20px 0;
+    font-size: 0.92em;
+    table-layout: fixed;   /* evita que el contenido rompa el layout */
+}
+
+.tabla-seccion th {
+    background: #034615;
+    color: white;
+    padding: 9px 12px;
+    text-align: center;
+    word-wrap: break-word;
+}
+
+.tabla-seccion td {
+    padding: 10px 12px;
+    vertical-align: top;
+    border: 1px solid #c8e6c9;
+    word-wrap: break-word;  /* el texto no se sale de la celda */
+}
+
+/* Filas pares con fondo verde muy claro */
+.tabla-seccion tr:nth-child(even) td {
+    background: #f0faf1;
+}
+
+/* Celda que contiene imagen */
+.celda-imagen {
+    vertical-align: middle;
+    text-align: center;
+    width: 30%;  /* la imagen ocupa el 30% del ancho de la tabla */
+}
+
+
+/* ============================================
+   TABLA DEL ASIDE
+   ============================================ */
+.tabla-aside {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.82em;
+    margin-top: 8px;
+}
+
+.tabla-aside th {
+    background: #034615;
+    color: white;
+    padding: 6px 8px;
+    text-align: center;
+    word-wrap: break-word;
+}
+
+.tabla-aside td {
+    padding: 6px 8px;
+    border: 1px solid #c8e6c9;
+    word-wrap: break-word;
+}
+
+/* ============================================
+   TABLA HACKER VS CRACKER
+   ============================================ */
+.th-hacker {
+    background: #27ae60 !important;
+    font-size: 1em;
+}
+
+.th-cracker {
+    background: #e74c3c !important;
+    font-size: 1em;
+}
+
+/* Tabla de sombreros (anidada dentro de una celda) */
+.tabla-sombreros {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 0.88em;
+    table-layout: fixed;
+}
+
+.tabla-sombreros td {
+    padding: 8px 10px;
+    border: 1px solid #999;
+    vertical-align: top;
+    word-wrap: break-word;
+}
+
+.th-blanco {
+    background: #555 !important;
+    color: white !important;
+    padding: 8px;
+}
+
+.th-gris {
+    background: #777 !important;
+    color: white !important;
+    padding: 8px;
+}
+
+.th-negro {
+    background: #111 !important;
+    color: white !important;
+    padding: 8px;
+}
+
+/* ============================================
+   IMAGENES - max-width: 100% es lo mas importante
+   para que no se salgan de su celda
+   ============================================ */
+.imagen-seccion {
+    max-width: 100%;      /* nunca mas ancha que su celda */
+    width: 260px;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+}
+
+.imagen-articulo {
+    max-width: 100%;      /* nunca mas ancha que su celda */
+    width: 200px;
+    height: 140px;
+    object-fit: cover;
+    /*display: block;*/
+    /*margin: 0 auto;*/
+    
+}
+
+.imagen-tabla {
+    max-width: 100%;      /* nunca mas ancha que su celda */
+    width: 100px;
+    height: 75px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 6px auto;
+}
+
+/* ============================================
+   VIDEOS (iframe)
+   ============================================ */
+iframe {
+    max-width: 100%;      /* el video no se sale de su contenedor */
+    margin: 10px 0;
+    border: 2px solid #c8e6c9;
+    text-align: center;
+}
+
+.contenedor-video {
+    text-align: center;
+}
+
+
+/* ============================================
+   ENLACES
+   ============================================ */
+a {
+    color: #1a7a2e;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #03e948;
+}
+

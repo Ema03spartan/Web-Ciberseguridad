@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Emanuel romero">
+    <meta name="description" content="Pagina informativa sobre ciberseguridad">
+    <title>Informacion de Ciberseguridad</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+    <!-- TABLA PRINCIPAL: esta tabla arma toda la estructura de la pagina -->
+    <table border="1" class="tabla-principal">
+        <!-- Fila invisible que define el ancho de cada columna -->
+        <tr>
+            <td style="width: 75%; padding: 0; border: 0;"></td>
+            <td style="width: 25%; padding: 0; border: 0;"></td>
+        </tr>
+
+        <!--  CABECERA (header)  -->
+        <tr>
+            <td colspan="2">
+                <header>
+                    <img src="Img/logo.png" alt="Logo Ciberseguridad" class="logo">
+                    <h1>Ciberseguridad: Protege tu Mundo Digital</h1>
+                </header>
+            </td>
+        </tr>
+
+        <!-- MENU DE NAVEGACION (nav) -->
+        <tr>
+            <td colspan="2">
+                <nav>
+                    <a href="#introduccion">Introduccion</a>
+                    <a href="#amenazas">Amenazas Comunes</a>
+                    <a href="#buenas-practicas">Buenas Practicas</a>
+                    <a href="#hacker-cracker">Hacker vs Cracker</a>
+                    <a href="#recursos">Recursos</a>
+                </nav>
+            </td>
+        </tr>
+
+        <!-- CONTENIDO PRINCIPAL (main) a la izquierda + ASIDE a la derecha -->
+        <tr>
+            <!-- CELDA IZQUIERDA: main (contenido principal) -->
+            <td class="celda-main">
+                <main>
+                   
+                    <section id="introduccion">
+                        <h2>Introduccion a la Ciberseguridad</h2>
+
+                        <!-- Tabla con imagen y texto lado a lado -->
+                        <table border="1" class="tabla-seccion">
+                            <tr>
+                                <th colspan="2">Que es la Ciberseguridad?</th>
+                            </tr>
+                            <tr>
+                                <td class="celda-imagen">
+                                    <img src="Img/ciberseguridad.jpg" alt="Ciberseguridad" class="imagen-seccion">
+                                </td>
+                                <td>
+                                    <p>La ciberseguridad es el conjunto de practicas, tecnologias y procesos disenados para proteger sistemas, redes y datos de ataques digitales.</p>
+                                    <p>En el mundo actual, donde casi todo esta conectado a internet, proteger nuestra informacion es fundamental.</p>
+                                    <p>Afecta a todos: personas, empresas y gobiernos de cualquier tamaño.</p>
+                                </td>
+                            </tr>
+                        </table>
+
+                        <p><strong>Video: Introduccion a la Ciberseguridad</strong></p>
+                        <div class="contenedor-video">
+                        <iframe width="700" 
+                        height="400"
+                        src="https://www.youtube.com/embed/0TPpDSpUuss?si=0ynA8Lq25kjC2ZP1&amp;start=33" 
+                        title="YouTube video player" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                        </iframe>
+                        </div> 
+                    </section>
+
+                    <section id="amenazas">
+                        <h2>Amenazas Comunes</h2>
+
+                        <!-- Tabla con colspan y rowspan para mostrar amenazas -->
+                        <table border="1" class="tabla-seccion">
+                            <tr>
+                                <th colspan="3">Tipos de Amenazas en Ciberseguridad</th>
+                            </tr>
+                            <tr>
+                                <th>Amenaza</th>
+                                <th>Descripcion</th>
+                                <th>Ejemplo</th>
+                            </tr>
+                            <tr>
+                                <td><strong>Phishing</strong></td>
+                                <td>El atacante se hace pasar por una entidad confiable para robar contrasenas o datos personales.</td>
+                                <td>Un correo falso de tu banco pidiendo que verifiques tu cuenta.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Malware</strong></td>
+                                <td>Software malicioso disenado para danar o infiltrarse en un dispositivo.</td>
+                                <td>Un archivo descargado de internet que resulta ser un virus.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ransomware</strong></td>
+                                <td>Cifra tus archivos y pide un rescate para devolverte el acceso.</td>
+                                <td>El ataque WannaCry que afecto hospitales en 2017.</td>
+                            </tr>
+                            <tr>                              
+                                <td rowspan="2"><strong>Ataques a Redes</strong></td>
+                                <td>DDoS: Se satura un servidor con miles de peticiones hasta que colapsa.</td>
+                                <td>Caida de servicios como PlayStation Network.</td>
+                            </tr>
+                            <tr>
+                                <td>Man-in-the-Middle: El atacante intercepta la comunicacion entre dos personas.</td>
+                                <td>Robo de datos en una red WiFi publica.</td>
+                            </tr>
+                        </table>
+                        
+                        <table border="1" class="tabla-seccion">
+                            <tr>
+                                <th colspan="2">El Phishing en detalle</th>
+                            </tr>
+                            <tr>
+                                <td> 
+                                <p><strong>Video: ¿Que es un ataque de phishing?</strong></p>
+                                    <iframe width="560" 
+                                    height="315" 
+                                    src="https://www.youtube.com/embed/8ktaGnFkOoc?si=LNlToDzNKrRcc-Qb&amp;start=26" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                                    </iframe>
+                                </td>
+                                <td class="celda-imagen">
+                                    <p>El phishing es uno de los ataques mas comunes porque no necesita hackear sistemas, solo engana a las personas.</p>
+                                    <p><strong>Como reconocerlo:</strong></p>
+                                    <p>- El remitente tiene un correo extrano.</p>
+                                    <p>- Te pide ingresar datos urgentemente.</p>
+                                    <p>- El enlace lleva a una pagina falsa.</p>
+                                    <p>- Tiene faltas de ortografia o errores de formato.</p>
+                                    <img src="Img/phishing.jpg" alt="Phishing" class="imagen-articulo">
+                                </td>
+                            </tr>
+                        </table>
+                        
+                        <table border="1" class="tabla-seccion">
+                            <tr>
+                                <th colspan="2">El Malware en detalle</th>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <p>El malware viene en muchas formas: virus, troyanos, spyware y ransomware son las mas comunes.</p>
+                                    <p><strong>Como protegerte:</strong></p>
+                                    <p>- Instala un antivirus actualizado.</p>
+                                    <p>- No descargues archivos de sitios no oficiales.</p>
+                                    <p>- No hagas clic en anuncios sospechosos.</p>
+                                    <p>- Mantén tu sistema operativo actualizado.</p>
+                                </td>
+                                <td class="celda-imagen">
+                                    <img src="Img/malware.jpg" alt="Malware" class="imagen-articulo">
+                                </td>
+                            </tr>
+                        </table>
+                    </section>
+                    
+                    <section id="buenas-practicas">
+                        <h2>Buenas Practicas de Seguridad</h2>
+
+                        <table border="1" class="tabla-seccion">
+                            <tr>
+                                <th colspan="2">Como protegerte en internet</th>
+                            </tr>
+                            <tr>
+                                <th>Practica</th>
+                                <th>Por que es importante</th>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <img src="Img/password.png" alt="Contraseña segura" class="imagen-tabla">
+                                    <p><strong>Usa Contraseñas Fuertes</strong></p>
+                                </td>
+                                <td>
+                                    <p>Combina letras mayusculas, minusculas, numeros y simbolos. Evita tu nombre o fecha de nacimiento. Usa un gestor de contrasenas.</p>
+                                    <p>Ejemplo seguro: Tigre_Azul_2024!</p>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>Actualiza tu Software</strong></td>
+                                <td>Las actualizaciones corrigen vulnerabilidades. Un sistema desactualizado es una puerta abierta para los atacantes.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Cuidado con el WiFi Publico</strong></td>
+                                <td>Evita acceder a cuentas bancarias en redes publicas. Si debes hacerlo, usa una VPN.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Autenticacion en Dos Pasos</strong></td>
+                                <td>Activa la verificacion en dos pasos. Asi, aunque roben tu contrasena, no podran entrar sin el segundo codigo.</td>
+                            </tr>
+                        </table>
+                    </section>
+
+                    <section id="hacker-cracker">
+                        <h2>Hacker vs Cracker: Cual es la diferencia?</h2>
+                        <p>Mucha gente usa la palabra hacker para referirse a alguien que hace cosas malas en internet, pero existe una diferencia importante:</p>
+
+                        <table border="1" class="tabla-seccion">
+                            <tr>
+                                <th colspan="2">Hacker vs Cracker</th>
+                            </tr>
+                            <tr>
+                                <th class="th-hacker">HACKER</th>
+                                <th class="th-cracker">CRACKER</th>
+                            </tr>
+                            <tr>
+                                <td class="celda-imagen">
+                                    <img src="Img/hacker.jpg" alt="Hacker etico" class="imagen-articulo">
+                                </td>
+                                <td class="celda-imagen">
+                                    <img src="Img/cracker.jpg" alt="Cracker" class="imagen-articulo">
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Persona con altos conocimientos tecnicos en informatica y seguridad.</td>
+                                <td>Persona que usa sus conocimientos para acceder ilegalmente a sistemas ajenos.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Intencion:</strong> Resolver problemas y mejorar la seguridad de los sistemas con permiso.</td>
+                                <td><strong>Intencion:</strong> Robar datos, causar dano u obtener beneficios ilegales.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Es ilegal?</strong> No. Los hackers eticos tienen permiso para actuar.</td>
+                                <td><strong>Es ilegal?</strong> Si. Sus acciones son delitos informaticos.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Ejemplo:</strong> Un experto contratado por una empresa para encontrar fallos en su sistema.</td>
+                                <td><strong>Ejemplo:</strong> Alguien que accede a cuentas bancarias para robar dinero.</td>
+                            </tr>
+                            
+                            <tr>
+                                <td colspan="2">
+                                    <strong>Tipos de Hackers segun su sombrero:</strong>
+                                    <!-- Tabla anidada (tabla dentro de una celda) -->
+                                    <table border="1" class="tabla-sombreros">
+                                        <tr>
+                                            <th class="th-blanco">Sombrero Blanco</th>
+                                            <th class="th-gris">Sombrero Gris</th>
+                                            <th class="th-negro">Sombrero Negro</th>
+                                        </tr>
+                                        <tr>
+                                            <td>Hacker etico que trabaja con permiso para mejorar la seguridad.</td>
+                                            <td>Actua sin permiso pero sin intencion de causar dano grave.</td>
+                                            <td>Actua ilegalmente con fines maliciosos. Es el cracker.</td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                        <p><strong>Video: Hacker Etico vs Cracker vs Phreaker</strong></p>
+                        <div class="contenedor-video">
+                        <iframe
+                            width="560"
+                            height="315"
+                            src="https://www.youtube.com/embed/DK4dTODcX68?si=ynnnZ-hFmf28vxW4"
+                            title="YouTube video player"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                        </iframe>
+                        </div>
+                    </section>
+                    
+                    <section id="recursos">
+                        <h2>Recursos Adicionales</h2>
+                        <table border="1" class="tabla-seccion">
+                            <tr>
+                                <th colspan="3">Sitios y Recursos Recomendados</th>
+                            </tr>
+                            <tr>
+                                <th>Recurso</th>
+                                <th>Que ofrece</th>
+                                <th>Enlace</th>
+                            </tr>
+                            <tr>
+                                <td><strong>OWASP</strong></td>
+                                <td>Guias sobre seguridad en aplicaciones web.</td>
+                                <td><a href="https://owasp.org" target="_blank">owasp.org</a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>NIST</strong></td>
+                                <td>Publica marcos y estandares de ciberseguridad.</td>
+                                <td><a href="https://nist.gov" target="_blank">nist.gov</a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>CERT</strong></td>
+                                <td>Informa sobre amenazas informaticas activas.</td>
+                                <td><a href="https://www.cert.org" target="_blank">cert.org</a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Have I Been Pwned</strong></td>
+                                <td>Te dice si tu correo estuvo en alguna filtracion de datos.</td>
+                                <td><a href="https://haveibeenpwned.com" target="_blank">haveibeenpwned.com</a></td>
+                            </tr>
+                        </table>
+                    </section>
+                </main>
+            </td>
+            <!-- CELDA DERECHA: aside (contenido lateral) -->
+            <td class="celda-aside">
+                <aside>
+                    <h1>SABIAS QUE...</h1>
+                    <p>Cada <strong>39 segundos</strong> ocurre un ciberataque en el mundo.</p>
+                    <h2>Consejo Rapido</h2>
+                    <p>Nunca compartas tu contraseña por mensaje, ni con personas de confianza.</p>
+                    <h2>Ciberseguridad en Numeros</h2>
+                    <table border="1" class="tabla-aside">
+                        <tr>
+                            <th>Dato</th>
+                            <th>Cifra</th>
+                        </tr>
+                        <tr>
+                            <td>Ataques diarios</td>
+                            <td>+2,200</td>
+                        </tr>
+                        <tr>
+                            <td>Costo promedio de una filtracion</td>
+                            <td>$4.4M USD</td>
+                        </tr>
+                        <tr>
+                            <td>Empleos sin cubrir</td>
+                            <td>3.5 millones</td>
+                        </tr>
+                    </table>
+                    <h2>!!!Datos importantes¡¡¡</h2 >
+                    <p>El <strong>phishing</strong> representa el <strong>80%</strong> de los incidentes de seguridad reportados.</p>
+                    <p><strong>¿Qieres saber que es un malware?</strong></p>
+                                    <iframe width="100%" 
+                                    height="150" 
+                                    src="https://www.youtube.com/embed/zNhNjnlJ46Y?si=YjkflcRC2uK4D4Av" 
+                                    title="YouTube video player" 
+                                    frameborder="0" 
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+                                    </iframe>
+                    <p><strong>A continuacion te dejo un video informativo
+                        para que sepas cuales son las buenas practicas de ciberseguridad</strong></p>
+                            <iframe width="100%"
+                            height="150"
+                            src="https://www.youtube.com/embed/NtDT-S6FDtM?si=MdNuAfNXoXstuLbS"
+                            title="YouTube video player"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                            </iframe>
+                </aside>
+            </td>
+        </tr>
+        <!-- PIE DE PAGINA (footer) -->
+        <tr>
+            <td colspan="2">
+                <footer>
+                    <p>Copyright 2026 Informacion de Ciberseguridad. Todos los derechos reservados.</p>
+                    <p>Pagina creada con fines academicos.</p>
+                    <p>Johan Emanuel Rodriguez Romero - 20222578102</p>
+                </footer>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
